@@ -1,16 +1,15 @@
-## Hi there 👋
+# Sondos Elhadad
 
-<!--
-**sona-27470/sona-27470** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineering student at Galala University**
 
-Here are some ideas to get you started:
+I’m interested in applied machine learning, computer vision, and data science. I enjoy working through how a method makes a prediction and how to explain its results.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### [Mutual Friend Detection](https://github.com/sona-27470/mutual_friend_detection)
+
+A Python notebook that analyzes a Facebook ego network with **1,034 users and 26,749 friendships**. It ranks potential connections by counting mutual friends and visualizes how connections are distributed across the network.
+
+**Tools** · Python, Jupyter, NetworkX, Matplotlib
+
+[Read the project and setup guide](https://github.com/sona-27470/mutual_friend_detection#readme) · [Explore the notebook and its outputs](https://github.com/sona-27470/mutual_friend_detection/blob/main/software1.ipynb)
