@@ -18,6 +18,12 @@ A desktop application with separate workflows for administrators, teachers, and 
 
 **Tools** · Python, Tkinter, MySQL, ReportLab
 
+### [SafeGuard KBS](https://github.com/sona-27470/safeguard-kbs)
+
+A Tkinter coursework prototype that uses backward chaining and weighted IF–THEN rules to evaluate fictional domestic-violence scenarios and show which rules matched.
+
+**Tools** · Python, Tkinter, rule-based inference
+
 ### [Mutual Friend Detection](https://github.com/sona-27470/mutual_friend_detection)
 
 A Python notebook that analyzes a Facebook ego network with **1,034 users and 26,749 friendships**. It ranks potential connections by counting mutual friends and visualizes how connections are distributed across the network.
