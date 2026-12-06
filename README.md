@@ -1,33 +1,14 @@
 # Sondos Elhadad
 
-**AI Engineering student at Galala University**
+I’m an AI Engineering student at Galala University. My projects range from comparing neural networks for speech classification to building a desktop application backed by a relational database.
 
-I’m interested in applied machine learning, computer vision, and data science. I enjoy working through how a method makes a prediction and how to explain its results.
+## Selected projects
 
-## Featured projects
+| Project | What it does | Tools |
+| --- | --- | --- |
+| [Speech Emotion Recognition](https://github.com/sona-27470/speech-emotion-recognition) | Compares an MLP and a CNN for classifying speech using audio features extracted from RAVDESS. | PyTorch, librosa, scikit-learn |
+| [Student Information Management System](https://github.com/sona-27470/student-information-management-system) | Manages enrollment, attendance, grades, and report cards through separate views for administrators, teachers, and students. | Python, Tkinter, MySQL |
+| [SafeGuard KBS](https://github.com/sona-27470/safeguard-kbs) | Demonstrates backward chaining and shows which rules matched in a fictional scenario. | Python, Tkinter |
+| [Mutual Friend Detection](https://github.com/sona-27470/mutual_friend_detection) | Analyzes a social graph and ranks potential connections by shared neighbors. | NetworkX, Jupyter |
 
-### [Speech Emotion Recognition](https://github.com/sona-27470/speech-emotion-recognition)
-
-A PyTorch notebook that extracts MFCC features from RAVDESS speech recordings and compares an MLP and CNN for classifying negative, neutral, and positive emotions. The project README documents the evaluation limits and how to run the notebook on CPU.
-
-**Tools** · Python, PyTorch, librosa, scikit-learn, Optuna
-
-### [Student Information Management System (SIMS)](https://github.com/sona-27470/student-information-management-system)
-
-A desktop application with separate workflows for administrators, teachers, and students. It uses a relational database to manage enrollment, attendance, grades, GPAs, announcements, and PDF report cards.
-
-**Tools** · Python, Tkinter, MySQL, ReportLab
-
-### [SafeGuard KBS](https://github.com/sona-27470/safeguard-kbs)
-
-A Tkinter coursework prototype that uses backward chaining and weighted IF–THEN rules to evaluate fictional domestic-violence scenarios and show which rules matched.
-
-**Tools** · Python, Tkinter, rule-based inference
-
-### [Mutual Friend Detection](https://github.com/sona-27470/mutual_friend_detection)
-
-A Python notebook that analyzes a Facebook ego network with **1,034 users and 26,749 friendships**. It ranks potential connections by counting mutual friends and visualizes how connections are distributed across the network.
-
-**Tools** · Python, Jupyter, NetworkX, Matplotlib
-
-[Read the project and setup guide](https://github.com/sona-27470/mutual_friend_detection#readme) · [Explore the notebook and its outputs](https://github.com/sona-27470/mutual_friend_detection/blob/main/software1.ipynb)
+[View the project index](https://github.com/users/sona-27470/projects/1)
